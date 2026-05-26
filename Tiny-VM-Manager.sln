@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33627.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HyperV.NET", "HyperV.NET\HyperV.NET.csproj", "{942E32A4-CAE1-430D-98C9-330A8DF43BA9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Tiny-VM-Manager", "Tiny-VM-Manager\Tiny-VM-Manager.csproj", "{E2DEA3B2-3A78-4E52-B705-733477E3F606}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0858800F-96F1-4F36-B103-43A0F995CFF3}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{942E32A4-CAE1-430D-98C9-330A8DF43BA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{942E32A4-CAE1-430D-98C9-330A8DF43BA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{942E32A4-CAE1-430D-98C9-330A8DF43BA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{942E32A4-CAE1-430D-98C9-330A8DF43BA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2DEA3B2-3A78-4E52-B705-733477E3F606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2DEA3B2-3A78-4E52-B705-733477E3F606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2DEA3B2-3A78-4E52-B705-733477E3F606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2DEA3B2-3A78-4E52-B705-733477E3F606}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20C881A3-B759-406E-AB91-50539D0C0900}
+	EndGlobalSection
+EndGlobal
